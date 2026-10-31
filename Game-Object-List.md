@@ -27,13 +27,13 @@ Dev Notes: Tracks each fighter's score and the current round number. Stores a re
 ## Round (Prefab)
 Type: Node3D<br>
 Relevant Components: n/a<br>
-Sub-Nodes: Fighter x2, Camera3D, Stage<br>
+Sub-Nodes: Fighter, Camera3D, Stage<br>
 Dev Notes: Contains the two fighters and the arena for one round. Uses two HumanFighters for versus mode, or one HumanFighter and one AIFighter for single-player mode. Connects to each fighter's dead signal and emits a round_end signal when a fighter is defeated.<br>
 
 ## Stage (Prefab)
 Type: Node3D<br>
 Relevant Components: n/a<br>
-Sub-Nodes: MeshInstance3D, StaticBody3D with CollisionShape3D, Marker3D x2, DirectionalLight3D, WorldEnvironment<br>
+Sub-Nodes: MeshInstance3D, StaticBody3D with CollisionShape3D, Marker3D, DirectionalLight3D, WorldEnvironment<br>
 Dev Notes: Contains the arena's visible geometry, floor collision, lighting, and background settings. Marker3D nodes define the fighters' starting positions and orientations. Instantiated from the stage PackedScene referenced by Match.<br>
 
 ## Fight Camera (Non-Prefab)
@@ -45,13 +45,13 @@ Dev Notes: Displays the fight. A camera script adjusts its position and orientat
 ## Title Screen (Non-Prefab)
 Type: Control<br>
 Relevant Components: n/a<br>
-Sub-Nodes: TextureRect, VBoxContainer, Button x4<br>
+Sub-Nodes: TextureRect, VBoxContainer, Button<br>
 Dev Notes: Displays the title-screen background and buttons for Versus, Single Player, Settings, and Quit. The selected game mode determines whether the match uses two human fighters or a human fighter and an AI fighter.<br>
 
 ## Settings Menu (Non-Prefab)
 Type: Control<br>
 Relevant Components: n/a<br>
-Sub-Nodes: TextureRect, VBoxContainer, HSlider x3, Label x3, Button<br>
+Sub-Nodes: TextureRect, VBoxContainer, HSlider, Label, Button<br>
 Dev Notes: Provides sliders for master, music, and sound-effect volume. Changes are passed to the global Settings script. The exit button returns to the previous menu.<br>
 
 ## Settings (Non-Prefab)
