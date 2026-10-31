@@ -10,7 +10,7 @@
 * Comments: N/A
 ## Arena
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/460eb271-9c02-4359-a674-6e8c5102e076" /> <br>
-* Description: This will be a simple 3D stage with a flat surface for fighting and background decorations that make it look like a jungle. The GLB will include textures.
+* Description: This will be a simple 3D stage with a flat surface for fighting and background decorations that make it look like a jungle. The GLB will include textures. It should have a sunset background.
 * Format: GLB
 * Comments: N/A
 ## Health Indicators
