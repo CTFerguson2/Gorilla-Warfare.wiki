@@ -1,5 +1,5 @@
 # Scene Diagram
-<img width="826" height="519" alt="Blank diagram (1)" src="https://github.com/user-attachments/assets/0bf05e75-cc4d-4d1c-8195-0da84976925a" />
+<img width="826" alt="Blank diagram (1)" src="https://github.com/user-attachments/assets/0bf05e75-cc4d-4d1c-8195-0da84976925a" />
 
 ***
 
