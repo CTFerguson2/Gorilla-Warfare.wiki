@@ -40,11 +40,11 @@ These are nodes used to position UI elements within the screen.
 This is a node used to create solid backgrounds for menus
 # fighter.gd
 This is the script that controls how each fighter plays. The player_controller.gd and ai_controller.gd scripts indirectly manipulate the player by going making requests to this one.
-# player_controller.gd
+# human_fighter.gd
 This is the script that reads the human player's input and makes requests to the fighter.
-# ai_controller.gd
+# ai_fighter.gd
 This is the script that chooses the AI's actions and makes requests to the fighter.
-# match_manager.gd
+# match.gd
 This is the script that tarts and resets rounds, tracks round wins, and determines the winner of each match.
 # camera.gd
 This is the script that positions the camera to follow the fighters and keep both visible.
