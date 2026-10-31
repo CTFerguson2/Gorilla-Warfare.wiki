@@ -1,6 +1,6 @@
 # Visual Assets
 ## Gorilla
-<img width="300" lt="GorillaConcept2" src="https://github.com/user-attachments/assets/4b5d68b5-4e9a-4df2-8035-9e62da9557a6" />
+<img width="300" lt="GorillaConcept2" src="https://github.com/user-attachments/assets/4b5d68b5-4e9a-4df2-8035-9e62da9557a6" /> <br>
 * Description: This will be a model of a low-poly gorilla wearing a karategi. Both fighters will use the same model, but their karategis will be colored differently to help players tell them apart. The GLB for the gorilla will include its skeleton, textures, and various animated sequences.
 * Animation sequences:
   * Idle: The gorilla assumes a defensive stance and bouncing up and down slightly. <img width="300"  alt="GorillaConcept1" src="https://github.com/user-attachments/assets/69270f80-96da-49f7-b42a-41425d2ee2bd" /> <br>
